@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>title</key><string>图标魔形</string>
+    <key>items</key>
+    <array>
+        <dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>基本设置</string></dict>
+        <dict><key>cell</key><string>PSSwitchCell</string><key>label</key><string>启用插件</string><key>key</key><string>enabled</string><key>defaults</key><string>com.axs.iconmorph</string><key>default</key><false/></dict>
+        <dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>呼吸灯效果</string></dict>
+        <dict><key>cell</key><string>PSSwitchCell</string><key>label</key><string>启用呼吸灯</string><key>key</key><string>breathingEnabled</string><key>defaults</key><string>com.axs.iconmorph</string><key>default</key><false/></dict>
+        <dict><key>cell</key><string>PSTitleValueCell</string><key>cellClass</key><string>AxsIconMorphSliderCell</string><key>label</key><string>呼吸强度</string><key>key</key><string>pulseIntensity</string><key>defaults</key><string>com.axs.iconmorph</string><key>default</key><real>0.5</real><key>min</key><real>0.0</real><key>max</key><real>1.0</real></dict>
+        <dict><key>cell</key><string>PSTitleValueCell</string><key>cellClass</key><string>AxsIconMorphSliderCell</string><key>label</key><string>呼吸速度</string><key>key</key><string>pulseSpeed</string><key>defaults</key><string>com.axs.iconmorph</string><key>default</key><real>1.0</real><key>min</key><real>0.2</real><key>max</key><real>3.0</real></dict>
+        <dict><key>cell</key><string>PSGroupCell</string><key>label</key><string>毛玻璃与圆角</string></dict>
+        <dict><key>cell</key><string>PSSwitchCell</string><key>label</key><string>启用毛玻璃</string><key>key</key><string>frostedEnabled</string><key>defaults</key><string>com.axs.iconmorph</string><key>default</key><false/></dict>
+        <dict><key>cell</key><string>PSTitleValueCell</string><key>cellClass</key><string>AxsIconMorphSliderCell</string><key>label</key><string>模糊半径</string><key>key</key><string>blurRadius</string><key>defaults</key><string>com.axs.iconmorph</string><key>default</key><real>10.0</real><key>min</key><real>0.0</real><key>max</key><real>30.0</real></dict>
+        <dict><key>cell</key><string>PSTitleValueCell</string><key>cellClass</key><string>AxsIconMorphSliderCell</string><key>label</key><string>图标圆角</string><key>key</key><string>cornerRadius</string><key>defaults</key><string>com.axs.iconmorph</string><key>default</key><real>12.0</real><key>min</key><real>0.0</real><key>max</key><real>40.0</real></dict>
+    </array>
+</dict>
+</plist>

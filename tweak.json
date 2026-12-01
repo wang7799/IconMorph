@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "name": "IconMorph",
+  "id": "iconmorph",
+  "display_name": "图标魔形",
+  "class_prefix": "AxsIconMorph",
+  "symbol_prefix": "axs_iconmorph",
+  "package": "com.axs.iconmorph",
+  "bundle": "com.apple.springboard",
+  "sdk_version": "16.5",
+  "minimum_ios": "14.0",
+  "preferences": true,
+  "slider": true,
+  "github_actions": true
+}
